@@ -12,7 +12,7 @@ I'm currently improving my programming skills and exploring the world of AI, Mac
 
 - 🎓 Pursuing B.E. in Information Technology.
 - 💻 Interested in Python and Software Development.
-- 🌱 Currently learning AI/ML and Web Development.
+- 🌱 Currently learning AI/ML and Web Development data analysis.
 - 🔍 Exploring new technologies and development tools.
 - 🤝 Interested in Open Source and collaborating with developers.
 - 🎯 My goal is to become a skilled software developer.
